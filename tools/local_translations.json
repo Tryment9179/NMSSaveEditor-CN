@@ -1,0 +1,221 @@
+{
+ "_note": "按 class 定点替换表 {class: {英文: 中文}}。只在本 class 内替换，用于两类情况：(1) 该字符串在本类里只作界面标签，但在别的类里是存档字段名（如 Health/Type）；(2) 枚举的「显示名字段」（与常量名分离，不参与存档读写）。构建时此表优先于全局表。",
+
+ "nomanssave/A.class":  { "OK": "确定" },
+ "nomanssave/i.class":  { "OK": "确定" },
+ "nomanssave/y.class":  { "OK": "确定" },
+
+ "nomanssave/I.class":  { "Name": "名称" },
+ "nomanssave/dE.class": { "Name": "名称" },
+
+ "nomanssave/X.class": {
+  "Type": "类型",
+  "Name": "名称",
+  "Predator": "捕食者"
+ },
+
+ "nomanssave/bd.class": {
+  "Name": "名称",
+  "Type": "类型",
+  "Hyperdrive": "超光速引擎"
+ },
+
+ "nomanssave/bl.class": {
+  "Name": "名称",
+  "Type": "类型"
+ },
+
+ "nomanssave/dj.class": {
+  "Name": "名称",
+  "Type": "类型"
+ },
+
+ "nomanssave/dN.class": {
+  "Name": "名称",
+  "Type": "类型",
+  "Health": "生命值",
+  "Shield": "护盾",
+  "Hyperdrive": "超光速引擎",
+  ". Are you sure?\nNOTE: Any incompatible technology installed on the ship will be deleted.": "。确定要继续吗？\n注意：飞船上不兼容的技术将被一并删除。"
+ },
+
+ "nomanssave/aJ.class": {
+  "Health": "生命值",
+  "Shield": "护盾",
+  "Energy": "能量",
+  "Units": "单位",
+  "Nanites": "纳米星团"
+ },
+
+ "nomanssave/cT.class": { "Products/Substances": "产品/物质" },
+ "nomanssave/cs.class": { "Products/Substances": "产品/物质" },
+
+ "nomanssave/cg.class": {
+  "ID:": "编号:",
+  "N/A": "无"
+ },
+
+ "nomanssave/dz.class": { "Replace/Save": "替换/保存" },
+
+ "nomanssave/dQ.class": {
+  "Are you sure you want to delete this ship?\nAll items and technology in the ship inventory will be lost!": "确定要删除这艘飞船吗？\n飞船库存中的所有物品与技术都会丢失！"
+ },
+
+ "nomanssave/dq.class": {
+  "Are you sure you want to delete this multitool?\nAll technology in the multitool will be lost!": "确定要删除这个多用途工具吗？\n多用途工具中的所有技术都会丢失！"
+ },
+
+ "nomanssave/Application.class": {
+  "Save file has been deleted externally. Would you like to reload?\nNOTE: All changes made in the editor will be lost.": "存档文件已被外部删除。是否要重新加载？\n注意：在编辑器里做的所有修改都会丢失。",
+  "Save file has been modified externally. Would you like to reload?\nNOTE: All changes made in the editor will be lost.": "存档文件已被外部修改。是否要重新加载？\n注意：在编辑器里做的所有修改都会丢失。",
+  "No Man's Sky Save Editor - 1.21.0 (SWARM)": "无人深空存档编辑器 - 1.21.0 (SWARM)",
+  "Open File/Path": "打开文件/路径",
+  "Main": "主页",
+  "Description": "描述",
+  "This mode removes any restrictions imposed by the editor.\nUSE WITH CAUTION: Changes made in test mode may not work in game.": "此模式会移除编辑器施加的一切限制。\n请谨慎使用：测试模式下所做的修改在游戏中可能无效。"
+ },
+
+ "nomanssave/a.class": {
+  "No Man's Sky Save Editor\r\n\r\nVersion: 1.21.0\r\nby GoatFungus\r\n\r\nFor further information visit:\r\nhttps://github.com/goatfungus/NMSSaveEditor": "无人深空存档编辑器\r\n\r\n版本：1.21.0\r\n作者：GoatFungus\r\n\r\n更多信息请访问：\r\nhttps://github.com/goatfungus/NMSSaveEditor"
+ },
+
+ "nomanssave/Q.class": {
+  "<html><font color=\"red\"><b>Please Note: No Man's Sky sometimes reverts these settings back to default.</b></font></html>": "<html><font color=\"red\"><b>请注意：无人深空有时会把这些设置恢复为默认值。</b></font></html>"
+ },
+
+ "nomanssave/gs.class": { "Money": "金钱" },
+
+ "nomanssave/ex.class": {
+  "Fuel": "燃料", "Metal": "金属", "Catalyst": "催化剂", "Stellar": "星际",
+  "Flora": "植物", "Earth": "土壤", "Exotic": "异域", "Special": "特殊",
+  "Component": "部件", "Consumable": "消耗品", "Tradeable": "可交易",
+  "Curiosity": "珍品", "Procedural": "程序生成", "Emote": "表情",
+  "Pet": "宠物", "Fish": "鱼类", "TechBox": "技术箱", "Ship": "飞船",
+  "Weapon": "武器", "Suit": "套装", "Personal": "个人", "Vehicle": "载具",
+  "Aquatic": "水生", "Mech": "机甲", "Maintenance": "维护", "Corvette": "护卫舰"
+ },
+
+ "nomanssave/eB.class": {
+  "Technology": "技术", "Product": "产品",
+  "Substance": "物质", "TechBox": "技术箱"
+ },
+
+ "nomanssave/gL.class": {
+  "Hauler": "拖运船", "Explorer": "探索船", "Shuttle": "穿梭机",
+  "Fighter": "战斗机", "Exotic": "异域飞船", "Living": "生物飞船",
+  "Solar": "太阳帆飞船", "Robot": "机器人飞船", "Corvette": "护卫舰"
+ },
+
+ "nomanssave/gx.class": {
+  "Standard": "标准", "Royal": "皇家", "Sentinel": "哨兵",
+  "Staff": "权杖", "Atlas": "阿特拉斯"
+ },
+
+ "nomanssave/gy.class": {
+  "Vy’keen": "维金",
+  "Vy’keen (Old)": "维金 (旧)"
+ },
+
+ "nomanssave/gq.class": {
+  "Combat": "战斗", "Exploration": "探索", "Industry": "工业",
+  "Trading": "贸易", "Loot": "战利品", "Stealth": "潜行"
+ },
+
+ "nomanssave/gr.class": {
+  "Combat": "战斗", "Exploration": "探索", "Diplomacy": "外交",
+  "Support": "支援", "Normandy": "诺曼底", "DeepSpace": "深空",
+  "DeepSpaceCommon": "普通深空", "Pirate": "海盗", "GhostShip": "幽灵船"
+ },
+
+ "nomanssave/eU.class": {
+  "Vy'keen": "维金", "Robot": "机器人", "Atlas": "阿特拉斯",
+  "Diplomats": "外交官", "Exotics": "异域", "None": "无", "Autophage": "自噬体"
+ },
+
+ "nomanssave/go.class": {
+  "Tiny": "微型", "Small": "小型", "Normal": "标准",
+  "Capital": "旗舰", "Pirate": "海盗"
+ },
+
+ "nomanssave/ax.class": { "Word": "单词" },
+
+ "nomanssave/bE.class": {
+  "Standing": "声望", "Predators": "掠食者",
+  "Pirates": "海盗", "Police": "警察", "Vy'keen": "维金"
+ },
+
+ "nomanssave/bl.class": { "Stats": "统计", "Totals": "总计", "Traits": "特性" },
+
+ "nomanssave/dE.class": {
+  "Stats": "统计", "Perks": "特权", "Seed": "种子", "Settlement": "殖民地"
+ },
+
+ "nomanssave/I.class":  { "Seed": "种子" },
+ "nomanssave/dj.class": { "Seed": "种子" },
+ "nomanssave/dN.class": { "Seed": "种子", "Ship": "飞船", "Unknown": "未知" },
+
+ "nomanssave/aH.class": {
+  "Java Vendor: ": "Java 供应商: ",
+  "Java Version: ": "Java 版本: ",
+  "Java Architecture: ": "Java 架构: ",
+  "Operating System: ": "操作系统: ",
+  "Working Dir: ": "工作目录: ",
+  "Look and Feel: ": "界面主题: "
+ },
+
+ "nomanssave/fH.class": {
+  "Description": "描述", "GameMode": "游戏模式", "LastModified": "最后修改",
+  "SaveName": "存档名", "StorageFile": "存储文件"
+ },
+
+ "nomanssave/fL.class": {
+  "Description": "描述", "GameMode": "游戏模式", "SaveName": "存档名",
+  "StorageFile": "存储文件", "ManifestFile": "清单文件"
+ },
+
+ "nomanssave/fQ.class": {
+  "Description": "描述", "GameMode": "游戏模式", "LastModified": "最后修改",
+  "SaveName": "存档名", "StorageFile": "存储文件", "ArchiveNumber": "归档编号",
+  "  CompressedSize: ": "  压缩后大小: ",
+  "  DecompressedSize: ": "  解压后大小: ",
+  "  TotalPlayTime: ": "  总时长: ",
+  "Error generating SHA-256 hash": "生成 SHA-256 校验值失败"
+ },
+
+ "nomanssave/fV.class": {
+  "ContainerFile": "容器文件", "DataFile": "数据文件",
+  "IndexData": "索引数据", "MetaFile": "元数据文件"
+ },
+
+ "nomanssave/fX.class": {
+  "ContainerFile": "容器文件", "DataFile": "数据文件",
+  "IndexData": "索引数据", "MetaFile": "元数据文件", "GameMode": "游戏模式",
+  "  filename: ": "  文件名: ", "  filename2: ": "  文件名2: ",
+  "  header: ": "  头: ", "  name: ": "  名称: "
+ },
+
+ "nomanssave/fS.class": {
+  "  compressed: ": "  压缩后: ", "  decompressed: ": "  解压后: ",
+  "  description: ": "  描述: ", "  name: ": "  名称: ",
+  "  totalPlayTime: ": "  总时长: ", "  version: ": "  版本: ",
+  "  unknown1: ": "  未知1: ", "  unknown2: ": "  未知2: "
+ },
+
+ "nomanssave/fY.class": { "Auto": "自动", "Manual": "手动" },
+
+ "nomanssave/fE.class": { "[EMPTY]": "[空]" },
+ "nomanssave/fN.class": { "[EMPTY]": "[空]" },
+ "nomanssave/fZ.class": { "[EMPTY]": "[空]" },
+ "nomanssave/fy.class": { "[EMPTY]": "[空]" },
+
+ "nomanssave/ep.class": { "Vehicle": "载具" },
+ "nomanssave/gv.class": { "Multitool [": "多用途工具 [" },
+ "nomanssave/gH.class": {
+  "Ship [": "飞船 [", "Unknown [": "未知 [", "General": "通用"
+ },
+ "nomanssave/cJ.class": { "No children for ": "没有子项: " },
+
+ "nomanssave/P.class": {
+  "Cannot move base computer.\nPlease ensure that your base has a suitable Signal Booster / Blueprint Analyser / Beacon placed where you want your base computer to be.": "无法移动基地电脑。\n请确保你的基地在目标位置放置了合适的信号增强器 / 蓝图分析仪 / 信标。"
+ }
+}

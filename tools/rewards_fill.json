@@ -1,0 +1,32 @@
+{
+ "rewards": {
+  "^EXPED_BUG_PACK": "几丁质飞行背包",
+  "^EXPED_BUG_ARMOR": "几丁质外骨骼",
+  "^EXPED_BUG_HAT": "几丁质上颚",
+  "^EXPED_BUG_GLOVE": "几丁质护手",
+  "^EXPED_BUG_BOOTS": "几丁质马刺",
+  "^EXPD_GHOSTFRIG": "被诅咒者的飞船",
+  "^EXPD_SHIPMAT13": "隐蔽涂装",
+  "^BLD_SHIPBREAK2": "无法回收的残骸",
+  "^BLD_SHIPBREAK4": "受损的飞船",
+  "^EXPD_ATLASPACK": "阿特拉斯飞行背包",
+  "^EXPD_ATLASHELM": "阿特拉斯头罩",
+  "^EXPD_PETCUST11": "机械爪",
+  "^S10_PART1A": "构造体头部：亚特拉迪姆",
+  "^S10_PART1B": "构造体头部：绯红",
+  "^S10_PART2": "构造体手部",
+  "^S10_PART3": "构造体躯干",
+  "^S10_PART4": "构造体足部",
+  "^S10_PART5": "构造体腿部",
+  "^SPEC_ROCKETHAT": "巡回者的头盔",
+  "^JETS_CORRUPT": "不谐尾迹",
+  "^EXPD_BANNER09": "乌托邦远征旗帜",
+  "^SPEC_BUCKETHELM": "惊惧面甲",
+  "^EXPD_SPEC02": "SSV Normandy SR1",
+  "^TWITCH_391": "孵化兜帽",
+  "^TWITCH_392": "机械爪",
+  "^TWITCH_334": "几何披风",
+  "^TWITCH_071": "动作追踪器",
+  "^TWITCH_029": "机器同伴"
+ }
+}

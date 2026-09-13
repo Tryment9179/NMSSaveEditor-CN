@@ -1,0 +1,8 @@
+{
+ "_note": "护卫舰名的补译（官方库中存在但一词多译，被唯一匹配策略跳过）",
+ "frigates": {
+  "Oil Burner": "燃油炉",
+  "Ablative Armour": "烧蚀装甲",
+  "Undying": "不朽"
+ }
+}

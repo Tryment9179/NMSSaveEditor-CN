@@ -1,0 +1,5 @@
+{
+ "_note": "这些字符串在指定 class 内【禁止翻译】。用途：它们是枚举常量名，而枚举常量名会被 Enum.name() 用作存档标识符（cN.m 按它匹配存档、cO.c 按它写回存档）。翻成中文会让存档读不出、写不对。",
+ "nomanssave/gd.class": ["Traders", "Warriors", "Explorers"],
+ "nomanssave/gG.class": ["Production"]
+}
