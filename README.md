@@ -128,7 +128,8 @@ tools/
 python build_cn.py  full_cn.jar
 python build_db_cn.py NMSSaveEditor-CN.jar full_cn.jar
 python build_enum_cn.py
-# 3. 打包
+# 3. 打包（先生成 jlink 运行时，见 tools/make_payload.py 头部注释）
+python make_payload.py NMSSaveEditor-CN.jar rt
 python build_exe.py
 ```
 
