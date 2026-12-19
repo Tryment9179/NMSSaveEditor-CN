@@ -121,12 +121,6 @@
   "Trading": "贸易", "Loot": "战利品", "Stealth": "潜行"
  },
 
- "nomanssave/gr.class": {
-  "Combat": "战斗", "Exploration": "探索", "Diplomacy": "外交",
-  "Support": "支援", "Normandy": "诺曼底", "DeepSpace": "深空",
-  "DeepSpaceCommon": "普通深空", "Pirate": "海盗", "GhostShip": "幽灵船"
- },
-
  "nomanssave/eU.class": {
   "Vy'keen": "维金", "Robot": "机器人", "Atlas": "阿特拉斯",
   "Diplomats": "外交官", "Exotics": "异域", "None": "无", "Autophage": "自噬体"
@@ -163,33 +157,14 @@
   "Look and Feel: ": "界面主题: "
  },
 
- "nomanssave/fH.class": {
-  "Description": "描述", "GameMode": "游戏模式", "LastModified": "最后修改",
-  "SaveName": "存档名", "StorageFile": "存储文件"
- },
-
- "nomanssave/fL.class": {
-  "Description": "描述", "GameMode": "游戏模式", "SaveName": "存档名",
-  "StorageFile": "存储文件", "ManifestFile": "清单文件"
- },
-
  "nomanssave/fQ.class": {
-  "Description": "描述", "GameMode": "游戏模式", "LastModified": "最后修改",
-  "SaveName": "存档名", "StorageFile": "存储文件", "ArchiveNumber": "归档编号",
   "  CompressedSize: ": "  压缩后大小: ",
   "  DecompressedSize: ": "  解压后大小: ",
   "  TotalPlayTime: ": "  总时长: ",
   "Error generating SHA-256 hash": "生成 SHA-256 校验值失败"
  },
 
- "nomanssave/fV.class": {
-  "ContainerFile": "容器文件", "DataFile": "数据文件",
-  "IndexData": "索引数据", "MetaFile": "元数据文件"
- },
-
  "nomanssave/fX.class": {
-  "ContainerFile": "容器文件", "DataFile": "数据文件",
-  "IndexData": "索引数据", "MetaFile": "元数据文件", "GameMode": "游戏模式",
   "  filename: ": "  文件名: ", "  filename2: ": "  文件名2: ",
   "  header: ": "  头: ", "  name: ": "  名称: "
  },
@@ -200,8 +175,6 @@
   "  totalPlayTime: ": "  总时长: ", "  version: ": "  版本: ",
   "  unknown1: ": "  未知1: ", "  unknown2: ": "  未知2: "
  },
-
- "nomanssave/fY.class": { "Auto": "自动", "Manual": "手动" },
 
  "nomanssave/fE.class": { "[EMPTY]": "[空]" },
  "nomanssave/fN.class": { "[EMPTY]": "[空]" },

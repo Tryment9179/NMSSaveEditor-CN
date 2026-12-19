@@ -138,6 +138,71 @@ def add_method(class_bytes, name, desc, code_builder, max_stack, max_locals,
     return bytes(out)
 
 
+def replace_method_code(class_bytes, name, desc, code_builder, max_stack, max_locals):
+    """替换已有方法的方法体代码（用于 gr.toString() 这种原版已自带 toString 的方法）。
+
+    新代码同样只允许纯直线无分支、无异常表，不需要 StackMapTable。
+    """
+    p = jclass.parse(class_bytes)
+    cp, raw, cp_end = p['cp'], p['raw'], p['cp_end']
+    if cp[-1] is None:
+        cp.pop()
+    code = code_builder(cp)
+    code_payload = (struct.pack('>HHI', max_stack, max_locals, len(code)) + code
+                    + struct.pack('>HH', 0, 0))
+
+    o = cp_end + 6
+    ic = _u2(raw, o)
+    o += 2 + ic * 2
+    fc = _u2(raw, o)
+    o += 2
+    for _ in range(fc):
+        o = _skip_member(raw, o)
+    methods_start = o
+    mc = _u2(raw, o)
+    o += 2
+    code_i = None
+    out_methods = bytearray()
+    found = False
+    for _ in range(mc):
+        acc, ni, di, ac = struct.unpack_from('>HHHH', raw, o)
+        o += 8
+        mname = cp[ni][1].decode('utf-8')
+        mdesc = cp[di][1].decode('utf-8')
+        attrs = []
+        for _ in range(ac):
+            ai, alen = struct.unpack_from('>HI', raw, o)
+            payload = raw[o + 6:o + 6 + alen]
+            o += 6 + alen
+            attrs.append((ai, payload))
+        if mname == name and mdesc == desc:
+            found = True
+            if code_i is None:
+                code_i = _add_utf8(cp, 'Code')
+            attrs = [(code_i, code_payload) if cp[ai][1] == b'Code' else (ai, payload)
+                     for ai, payload in attrs]
+        out_methods += struct.pack('>HHHH', acc, ni, di, len(attrs))
+        for ai, payload in attrs:
+            out_methods += struct.pack('>HI', ai, len(payload)) + payload
+    if not found:
+        raise RuntimeError(f'找不到方法 {name}{desc}')
+
+    out = bytearray(raw[:8]) + struct.pack('>H', len(cp))
+    for it in cp[1:]:
+        if it is None:
+            continue
+        tag, payload = it
+        out.append(tag)
+        if tag == 1:
+            out += struct.pack('>H', len(payload))
+        out += payload
+    out += raw[cp_end:methods_start]
+    out += struct.pack('>H', mc)
+    out += out_methods
+    out += raw[o:]
+    return bytes(out)
+
+
 def toString_delegating(helper_cls, helper_method):
     """生成 code_builder：return Helper.method(this.name());"""
     def build(cp):

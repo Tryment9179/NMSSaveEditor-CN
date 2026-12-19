@@ -50,6 +50,8 @@ def rebuild(parsed):
     """按当前 cp 内容重新拼出完整 class 字节（支持变长）。"""
     cp, raw = parsed['cp'], parsed['raw']
     out = bytearray(raw[:10])             # magic/minor/major/constant_pool_count
+    # 常量池可能被追加过项（如改 Methodref 目标），count 必须用当前长度重写
+    out[8:10] = struct.pack('>H', len(cp) if cp else 0)
     for i in range(1, len(cp)):
         item = cp[i]
         if item is None:

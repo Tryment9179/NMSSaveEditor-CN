@@ -69,6 +69,10 @@ def build(dst, verbose=True):
             for m in sorted(missing):
                 print('   ', repr(m))
 
+    # 主题/资源文件一并注入，避免成品的 FlatLaf.properties 与 theme_final.properties 脱节
+    theme_file = os.path.join(os.path.dirname(TRANS_FILE), 'theme_final.properties')
+    if os.path.exists(theme_file):
+        changed['nomanssave/FlatLaf.properties'] = open(theme_file, 'rb').read()
     patch_jar.update_entries(dst, changed)
 
     # 自检：每个 class 内部声明的类名必须与它在 jar 里的路径一致。

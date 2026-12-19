@@ -1,5 +1,67 @@
 {
  "_note": "这些字符串在指定 class 内【禁止翻译】。用途：它们是枚举常量名，而枚举常量名会被 Enum.name() 用作存档标识符（cN.m 按它匹配存档、cO.c 按它写回存档）。翻成中文会让存档读不出、写不对。",
- "nomanssave/gd.class": ["Traders", "Warriors", "Explorers"],
- "nomanssave/gG.class": ["Production"]
+ "nomanssave/gd.class": [
+  "Traders",
+  "Warriors",
+  "Explorers"
+ ],
+ "nomanssave/gG.class": [
+  "Production"
+ ],
+ "nomanssave/gr.class": [
+  "Combat",
+  "Exploration",
+  "Mining",
+  "Diplomacy",
+  "Support",
+  "Normandy",
+  "DeepSpace",
+  "DeepSpaceCommon",
+  "Pirate",
+  "GhostShip"
+ ],
+ "nomanssave/fY.class": [
+  "Auto",
+  "Manual"
+ ],
+ "nomanssave/fH.class": [
+  "StorageFile",
+  "LastModified",
+  "GameMode",
+  "SaveName",
+  "Description"
+ ],
+ "nomanssave/fL.class": [
+  "Description",
+  "GameMode",
+  "ManifestFile",
+  "SaveName",
+  "StorageFile"
+ ],
+ "nomanssave/fQ.class": [
+  "ArchiveNumber",
+  "Description",
+  "GameMode",
+  "LastModified",
+  "SaveName",
+  "StorageFile",
+  "ManifestFile"
+ ],
+ "nomanssave/fV.class": [
+  "ContainerFile",
+  "DataFile",
+  "IndexData",
+  "MetaFile",
+  "GameMode"
+ ],
+ "nomanssave/fX.class": [
+  "ContainerFile",
+  "DataFile",
+  "IndexData",
+  "MetaFile",
+  "GameMode"
+ ],
+ "nomanssave/fq.class": [
+  "PS4 - Save Wizard"
+ ]
 }

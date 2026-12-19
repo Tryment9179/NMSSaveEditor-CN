@@ -10,9 +10,11 @@ import java.util.HashMap;
  * （见 cO.c(Object)：Enum 分支显式调 name()），两条路径天然分离，
  * 所以在这里做映射不会破坏存档。</p>
  *
- * <p>本表只用于「没有独立显示名字段」的枚举 —— 这类枚举 toString() 直接返回
- * Enum.name()，必须整体覆写。至于自带显示名字段（私有 String name）的枚举
- * （gs/ex/gL/gx/gy/gq/gr/eU/go），直接改那个字段即可，不走本表。</p>
+ * <p>本表只用于「没有独立显示名字段」或「显示名字段被非显示路径依赖」的枚举：
+ * 普通自带显示名字段的枚举（gs/ex/gL/gx/gy/gq/eU/go），直接改那个字段即可。
+ * 例外是护卫舰类型 gr：它的显示名字段 name 被 gr.an() 用来解析存档与 frigates.xml 的
+ * primary/secondary，字段必须保持英文，只能靠覆写 toString() 显示中文
+ * （写回存档处已改调 gr.rawName() 取英文字段）。</p>
  */
 public final class CNEnum {
 
@@ -31,6 +33,8 @@ public final class CNEnum {
     private static final HashMap<String, String> GL = new HashMap<String, String>();
     /** 游戏模式（fn）*/
     private static final HashMap<String, String> FN = new HashMap<String, String>();
+    /** 护卫舰类型（gr）：字段 name 兼作解析键，必须保留英文，只覆写 toString() */
+    private static final HashMap<String, String> GR = new HashMap<String, String>();
 
     static {
         GI.put("Lush", "草木茂盛");
@@ -124,6 +128,17 @@ public final class CNEnum {
         FN.put("EXPEDITION", "远征");
         FN.put("RELAXED", "休闲");
         FN.put("CUSTOM", "自定义");
+
+        GR.put("COMBAT", "战斗");
+        GR.put("EXPLORATION", "探索");
+        GR.put("MINING", "采矿");
+        GR.put("DIPLOMACY", "外交");
+        GR.put("SUPPORT", "支援");
+        GR.put("NORMANDY", "诺曼底");
+        GR.put("DEEPSPACE", "深空");
+        GR.put("DEEPSPACECOMMON", "普通深空");
+        GR.put("PIRATE", "海盗");
+        GR.put("GHOSTSHIP", "幽灵船");
     }
 
     private static String tr(HashMap<String, String> m, String n) {
@@ -140,4 +155,5 @@ public final class CNEnum {
     public static String trGg(String n) { return tr(GG, n); }
     public static String trGl(String n) { return tr(GL, n); }
     public static String trFn(String n) { return tr(FN, n); }
+    public static String trGr(String n) { return tr(GR, n); }
 }
